@@ -1,0 +1,5 @@
+pandas
+pyoframe
+
+# For Jupyter notebooks
+ipykernel
